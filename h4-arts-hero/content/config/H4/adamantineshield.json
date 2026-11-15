@@ -1,41 +1,36 @@
 {
-	"adamantineShield":
-	{
-		"type": ["HERO"],
+	"adamantineShield" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "RELIC",
-		"value": 25000,	
-		"text":
-		{
-			"name": "Adamantine Shield",
-			"description": "{Adamantine Shield}\r\n\r\nGives all friendly targets +25% damage resistance. It also gives the hero +3 Defense. ",
-			"event": "You met an old man and agreed to give him a ride to his son's house, where he could die in peace. Unfortunately, the house turned out to be empty; no one had lived in it for many years. Not finding the son, you remained with the old man in his hour of death. In the last minutes before his death, the old man told you to take his Adamantine Shield for yourself."
+		"class" : "RELIC",
+		"value" : 25000,
+		"text" : {
+			"name" : "Adamantine Shield",
+			"description" : "{Adamantine Shield}\r\n\r\nGives all friendly targets +25% damage resistance. It also gives the hero +3 Defense. ",
+			"event" : "You met an old man and agreed to give him a ride to his son's house, where he could die in peace. Unfortunately, the house turned out to be empty; no one had lived in it for many years. Not finding the son, you remained with the old man in his hour of death. In the last minutes before his death, the old man told you to take his Adamantine Shield for yourself."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/adamantineShield.bmp",
-			"map": "H4/map/ADAMANTINESHIELD.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/adamantineShield.bmp",
+			"map" : "H4/map/ADAMANTINESHIELD.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"defence" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 3
+		"bonuses" : {
+			"defence" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 3
 			},
-			"meleeDamageReduction" :
-			{
-				"type": "GENERAL_DAMAGE_REDUCTION",
-				"subtype": "damageTypeMelee",
-				"val": 25
+			"meleeDamageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 25
 			},
-			"rangedDamageReduction" :
-			{
-				"type": "GENERAL_DAMAGE_REDUCTION",
-				"subtype": "damageTypeRanged",
-				"val": 25
+			"rangedDamageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
+				"val" : 25
 			}
 		}
 	}

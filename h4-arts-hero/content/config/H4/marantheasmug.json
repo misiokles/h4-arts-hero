@@ -1,28 +1,25 @@
 {
-	"marantheasMug":
-	{
-		"type": ["HERO"],
+	"marantheasMug" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MINOR",
-		"value": 4000,	
-		"text":
-		{
-			"name": "Maranthea's Mug",
-			"description": "{Maranthea's Mug}\r\n\r\nGives the hero +3 morale.",
-			"event": "You entered the tavern and sat down at the table of a group of already pretty tipsy dwarves. They passed a mug of wine around. The one who took the last sip bought a drink for the next round. After having to buy drinks several times in a row, you didn't feel any remorse about bringing Maranthea's Mug with you."
+		"class" : "MINOR",
+		"value" : 4000,
+		"text" : {
+			"name" : "Maranthea's Mug",
+			"description" : "{Maranthea's Mug}\r\n\r\nGives the hero +3 morale.",
+			"event" : "You entered the tavern and sat down at the table of a group of already pretty tipsy dwarves. They passed a mug of wine around. The one who took the last sip bought a drink for the next round. After having to buy drinks several times in a row, you didn't feel any remorse about bringing Maranthea's Mug with you."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/marantheasMug.bmp",
-			"map": "H4/map/MARANTHEASMUG.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/marantheasMug.bmp",
+			"map" : "H4/map/MARANTHEASMUG.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"morale" :
-			{
-				"type": "MORALE",
-				"val": 3
+		"bonuses" : {
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 3
 			}
 		}
 	}

@@ -1,72 +1,63 @@
 {
-	"necklaceOfNobility":
-	{
-		"type": ["HERO"],
+	"necklaceOfNobility" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "NECK",
-		"class": "MAJOR",
-		"value": 8000,
-		"text":
-		{
-			"name": "Necklace of Nobility",
-			"description": "{Necklace of Nobility}\r\n\r\nDoubles the number of all resources produced by hero.",
-			"event": "A very beautiful and richly dressed lady appeared before you. She complained to you that in the last two years she had not had a moment of peace from her fans, and asked you to take the Necklace of Nobility from her. This way she could get rid of her annoying fans and live in solitude for a while. You agreed, feeling a strong desire to hit on this lady."
+		"class" : "MAJOR",
+		"value" : 8000,
+		"text" : {
+			"name" : "Necklace of Nobility",
+			"description" : "{Necklace of Nobility}\r\n\r\nDoubles the number of all resources produced by hero.",
+			"event" : "A very beautiful and richly dressed lady appeared before you. She complained to you that in the last two years she had not had a moment of peace from her fans, and asked you to take the Necklace of Nobility from her. This way she could get rid of her annoying fans and live in solitude for a while. You agreed, feeling a strong desire to hit on this lady."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/necklaceOfNobility.bmp",
-			"map": "H4/map/NECKLACEOFNOBILITY.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/necklaceOfNobility.bmp",
+			"map" : "H4/map/NECKLACEOFNOBILITY.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"gold" :
-			{
-				"type": "GENERATE_RESOURCE",
+		"bonuses" : {
+			"gold" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.gold",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"wood" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"wood" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.wood",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"ore" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"ore" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.ore",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"mercury" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"mercury" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.mercury",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"sulfur" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"sulfur" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.sulfur",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"crystal" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"crystal" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.crystal",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			},
-			"gems" :
-			{
-				"type": "GENERATE_RESOURCE",
+			"gems" : {
+				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.gems",
-				"val": 100,
-				"valueType": "PERCENT_TO_ALL"
+				"val" : 100,
+				"valueType" : "PERCENT_TO_ALL"
 			}
 		}
 	}

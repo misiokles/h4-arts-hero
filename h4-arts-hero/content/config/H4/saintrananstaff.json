@@ -1,53 +1,46 @@
 {
-	"saintRanansStaff":
-	{
-		"type": ["HERO"],
+	"saintRanansStaff" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RIGHT_HAND",
-		"class": "RELIC",
-		"value": 15000,
-		"text":
-		{
-			"name": "Saint Ranan's Staff",
-			"description": "{Saint Ranan's Staff}\r\n\r\nDoubles the effect of all healing and ressurecting spells. Adds Expert Resurrection to hero's spellbook.",
-			"event": "The light from the fire led you to a lonely burning house. Having burst in there, you noticed the old priest - having inhaled smoke, he was lying on the floor. You pulled him out, but it was too late to save the house. Coming to his senses, the priest shook his head: ''It was a healing house, but now it is no longer there. No more! It's a sign! Be kind, take this for yourself and use it for good!'', he said, handing you the Saint Ranan's Staff." //fixme:quotation
+		"class" : "RELIC",
+		"value" : 15000,
+		"text" : {
+			"name" : "Saint Ranan's Staff",
+			"description" : "{Saint Ranan's Staff}\r\n\r\nDoubles the effect of all healing and ressurecting spells. Adds Expert Resurrection to hero's spellbook.",
+			"event" : "The light from the fire led you to a lonely burning house. Having burst in there, you noticed the old priest - having inhaled smoke, he was lying on the floor. You pulled him out, but it was too late to save the house. Coming to his senses, the priest shook his head: ''It was a healing house, but now it is no longer there. No more! It's a sign! Be kind, take this for yourself and use it for good!'', he said, handing you the Saint Ranan's Staff." //fixme:quotation
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/saintRanansStaff.bmp",
-			"map": "H4/map/SAINTRANANSSTAFF.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/saintRanansStaff.bmp",
+			"map" : "H4/map/SAINTRANANSSTAFF.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"ressurection" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
-				"subtype": "spell.resurrection",
-				"val": 100
+		"bonuses" : {
+			"ressurection" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
+				"subtype" : "spell.resurrection",
+				"val" : 100
 			},
-			"cure" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
-				"subtype": "spell.cure",
-				"val": 100
+			"cure" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
+				"subtype" : "spell.cure",
+				"val" : 100
 			},
-			"animateDead" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
-				"subtype": "spell.animateDead",
-				"val": 100
+			"animateDead" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
+				"subtype" : "spell.animateDead",
+				"val" : 100
 			},
-			"sacrifice" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
-				"subtype": "spell.sacrifice",
-				"val": 100
+			"sacrifice" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
+				"subtype" : "spell.sacrifice",
+				"val" : 100
 			},
-			"resurrection2" :
-			{
-				"type": "SPELL",
-				"subtype": "spell.resurrection",
-				"val": 3
+			"resurrection2" : {
+				"type" : "SPELL",
+				"subtype" : "spell.resurrection",
+				"val" : 3
 			}
 		}
 	}

@@ -1,47 +1,41 @@
 {
-	"bestiary":
-	{
-		"type": ["HERO"],
+	"bestiary" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MINOR",
-		"value": 3000,	
-		"text":
-		{
-			"name": "Elemental Bestiary",
-			"description": "{Elemental Bestiary}\r\n\r\nAdds all Summon Elementals hero's spellbook.",
-			"event": "When you were busy preparing for your modest meal, a man approached you and introduced himself as a seller of foreign books. He was desperately trying to sell you his first book. Out of curiosity, you decided to take a look at what he had, and immediately realized that this fool had no idea what he owned. You agreed to buy one tome from him for a few pieces of silver and, advising him to do something else, you left, holding the Elemental Bestiary in your hands."
+		"class" : "MINOR",
+		"value" : 3000,
+		"text" : {
+			"name" : "Elemental Bestiary",
+			"description" : "{Elemental Bestiary}\r\n\r\nAdds all Summon Elementals hero's spellbook.",
+			"event" : "When you were busy preparing for your modest meal, a man approached you and introduced himself as a seller of foreign books. He was desperately trying to sell you his first book. Out of curiosity, you decided to take a look at what he had, and immediately realized that this fool had no idea what he owned. You agreed to buy one tome from him for a few pieces of silver and, advising him to do something else, you left, holding the Elemental Bestiary in your hands."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/bestiary.bmp",
-			"map": "H4/map/BESTIARY.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/bestiary.bmp",
+			"map" : "H4/map/BESTIARY.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"fireElementalSpell" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"fireElementalSpell" : {
+				"type" : "SPELL",
 				"subtype" : "spell.fireElemental",
-				"val": 0
+				"val" : 0
 			},
-			"earthElementalSpell" :
-			{
-				"type": "SPELL",
+			"earthElementalSpell" : {
+				"type" : "SPELL",
 				"subtype" : "spell.earthElemental",
-				"val": 0
+				"val" : 0
 			},
-			"waterElementalSpell" :
-			{
-				"type": "SPELL",
+			"waterElementalSpell" : {
+				"type" : "SPELL",
 				"subtype" : "spell.waterElemental",
-				"val": 0
+				"val" : 0
 			},
-			"airElementalSpell" :
-			{
-				"type": "SPELL",
+			"airElementalSpell" : {
+				"type" : "SPELL",
 				"subtype" : "spell.airElemental",
-				"val": 0
+				"val" : 0
 			}
 		}
 	}

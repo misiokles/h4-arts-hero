@@ -1,27 +1,24 @@
 {
-	"greaterRingOfNegation":
-	{
-		"type": ["HERO"],
-		"slot": "RING",
-		"class": "RELIC",
-		"value": 24000,	
-		"text":
-		{
-			"name": "Greater Ring of Negation",
-			"description": "{Greater Ring of Negation}\r\n\r\nAllows to cast positive spells regardless of immunities of allied creatures.",
-			"event": "In the morning you decide to go fishing. While collecting worms under the stones, you found the Greater Ring of Negation."
+	"greaterRingOfNegation" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "RING",
+		"class" : "RELIC",
+		"value" : 24000,
+		"text" : {
+			"name" : "Greater Ring of Negation",
+			"description" : "{Greater Ring of Negation}\r\n\r\nAllows to cast positive spells regardless of immunities of allied creatures.",
+			"event" : "In the morning you decide to go fishing. While collecting worms under the stones, you found the Greater Ring of Negation."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/ringOfNegation.bmp",
-			"map": "H4/map/RINGOFNEGATION.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/ringOfNegation.bmp",
+			"map" : "H4/map/RINGOFNEGATION.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"receptive" :
-			{
-				"type": "RECEPTIVE"
+		"bonuses" : {
+			"receptive" : {
+				"type" : "RECEPTIVE"
 			}
 		}
 	}

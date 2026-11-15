@@ -1,28 +1,25 @@
 {
-	"breezeFalcon":
-	{
-		"type": ["HERO"],
+	"breezeFalcon" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MINOR",
-		"value": 2000,	
-		"text":
-		{
-			"name": "Breeze the Falcon",
-			"description": "{Breeze the Falcon}\r\n\r\nBreeze the Falcon increases your Scouting radius by +2.",
-			"event": "During your journey you hear the sounds of the fight. You came up to the sounds and see that a band of rogues had attacked the lonely hunter. You decide to help the hunter and defeat the rogues, but hunter is deadly wounded. Before his end, he asks you to take care of his bird, Breeze the Falcon."
+		"class" : "MINOR",
+		"value" : 2000,
+		"text" : {
+			"name" : "Breeze the Falcon",
+			"description" : "{Breeze the Falcon}\r\n\r\nBreeze the Falcon increases your Scouting radius by +2.",
+			"event" : "During your journey you hear the sounds of the fight. You came up to the sounds and see that a band of rogues had attacked the lonely hunter. You decide to help the hunter and defeat the rogues, but hunter is deadly wounded. Before his end, he asks you to take care of his bird, Breeze the Falcon."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/breezeFalcon.bmp",
-			"map": "H4/map/BREEZEFALCON.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/breezeFalcon.bmp",
+			"map" : "H4/map/BREEZEFALCON.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"sightRadius" :
-			{
-				"type": "SIGHT_RADIUS", 
-				"val": 2,
+		"bonuses" : {
+			"sightRadius" : {
+				"type" : "SIGHT_RADIUS",
+				"val" : 2,
 				"valueType" : "ADDITIVE_VALUE"
 			}
 		}

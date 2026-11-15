@@ -1,34 +1,47 @@
 {
 	"name" : "H4 artifacts for hero",
 	"description" : "Artifacts from Heroes of Might & Magic 4",
-	"author": "Graphics: Kuririn, mod : Warmonger",
-	"contact": "http://forum.vcmi.eu/viewtopic.php?t=686",
+	"author" : "Graphics: Kuririn, mod : Warmonger",
+	"contact" : "http://forum.vcmi.eu/viewtopic.php?t=686",
 	"version" : "1.08",
 	"modType" : "Artifacts",
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.8.0"
-	},	
-	"changelog" :
-	{
-        "1.08"   : [ "Update to vcmi-1.8 format" ],
-		"1.07"   : [ "Update to vcmi-1.7 format" ],
-		"1.06"   : [ "Added events to the artifacts, fixed some descriptions to be more in Heroes 3 style" ],
-        "1.05"   : [ "Polish translation added by FallainBlack" ],
-		"1.04"   : [ "Conversion to vcmi-1.4 format" ],
-		"1.03"   : [ "Conversion to vcmi-1.2 format" ],
-		"1.02"   : [ "Fixes" ],
-		"1.00"   : [ "Initial release" ]
 	},
-        "polish" : {
+	"changelog" : {
+		"1.08" : [
+			"Update to vcmi-1.8 format"
+		],
+		"1.07" : [
+			"Update to vcmi-1.7 format"
+		],
+		"1.06" : [
+			"Added events to the artifacts, fixed some descriptions to be more in Heroes 3 style"
+		],
+		"1.05" : [
+			"Polish translation added by FallainBlack"
+		],
+		"1.04" : [
+			"Conversion to vcmi-1.4 format"
+		],
+		"1.03" : [
+			"Conversion to vcmi-1.2 format"
+		],
+		"1.02" : [
+			"Fixes"
+		],
+		"1.00" : [
+			"Initial release"
+		]
+	},
+	"polish" : {
 		"name" : "Artefakty H4 dla bohatera ",
 		"description" : "Artefakty z Heroes of Might & Magic 4",
 		"translations" : [
 			"translation/h4-arts-hero/polish.json"
 		]
 	},
-	"artifacts" :
-	[
+	"artifacts" : [
 		"config/H4/ringofthelementals.json",
 		"config/H4/bowofTheElfKing.json",
 		"config/H4/fisbinofmisfortune.json",

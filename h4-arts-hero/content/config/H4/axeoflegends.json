@@ -1,36 +1,32 @@
 {
-	"axeOfLegends":
-	{
-		"type": ["HERO"],
+	"axeOfLegends" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RIGHT_HAND",
-		"class": "RELIC",
-		"value": 20000,	
-		"text":
-		{
-			"name": "Axe of Legends",
-			"description": "{Axe of Legends}\r\n\r\nIncreases the hero's Attack by 4. All friendly targets do +20% damage.",
-			"event": "Behind a hedge overgrown with ivy, you saw a dilapidated house. Having made your way through the bushes, you climbed into the house through the window. The air inside was stale. Here you stumbled upon the skeleton of the former owner of the house. Above him on the wall hung a magnificent Axe of Legends. Maybe it's not just an accident that you found it right now?"
+		"class" : "RELIC",
+		"value" : 20000,
+		"text" : {
+			"name" : "Axe of Legends",
+			"description" : "{Axe of Legends}\r\n\r\nIncreases the hero's Attack by 4. All friendly targets do +20% damage.",
+			"event" : "Behind a hedge overgrown with ivy, you saw a dilapidated house. Having made your way through the bushes, you climbed into the house through the window. The air inside was stale. Here you stumbled upon the skeleton of the former owner of the house. Above him on the wall hung a magnificent Axe of Legends. Maybe it's not just an accident that you found it right now?"
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/axeOfLegends.bmp",
-			"map": "H4/map/AXEOFLEGENDS.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/axeOfLegends.bmp",
+			"map" : "H4/map/AXEOFLEGENDS.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"attack" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "attack",
-				"val": 4
+		"bonuses" : {
+			"attack" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "attack",
+				"val" : 4
 			},
-			"creatureDamage" :
-			{
-				"type": "CREATURE_DAMAGE",
-				"subtype": "creatureDamageBoth",
-				"val": 20,
-				"valueType": "PERCENT_TO_ALL"
+			"creatureDamage" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"val" : 20,
+				"valueType" : "PERCENT_TO_ALL"
 			}
 		}
 	}

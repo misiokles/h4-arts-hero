@@ -1,113 +1,101 @@
 {
-	"apprenticesHandbook":
-	{
-		"type": ["HERO"],
+	"apprenticesHandbook" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "TREASURE",
-		"value": 2500,	
-		"text":
-		{
-			"name": "Apprentice's Handbook",
-			"description": "{Apprentice's Handbook}\r\n\r\nContains all first level spells.",
-			"event": "Stopping at a tavern to grab something to eat, you noticed that one leg of your table was shorter than the others and was propped up by some tattered book. You kicked the book out from under the foot, hid it in your bag and calmly finished your meal. Later, looking at this book, you recognized it as the Apprentice's Handbook."
+		"class" : "TREASURE",
+		"value" : 2500,
+		"text" : {
+			"name" : "Apprentice's Handbook",
+			"description" : "{Apprentice's Handbook}\r\n\r\nContains all first level spells.",
+			"event" : "Stopping at a tavern to grab something to eat, you noticed that one leg of your table was shorter than the others and was propped up by some tattered book. You kicked the book out from under the foot, hid it in your bag and calmly finished your meal. Later, looking at this book, you recognized it as the Apprentice's Handbook."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/apprenticesHandbook.bmp",
-			"map": "H4/map/APPRENTICESHANDBOOK.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/apprenticesHandbook.bmp",
+			"map" : "H4/map/APPRENTICESHANDBOOK.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"spellsOfLevel1" :
-			{
-				"type": "SPELLS_OF_LEVEL",
+		"bonuses" : {
+			"spellsOfLevel1" : {
+				"type" : "SPELLS_OF_LEVEL",
 				"subtype" : "spellLevel1",
-				"val": 0
+				"val" : 0
 			}
 		}
 	},
-	"journeymansNotebook":
-	{
-		"type": ["HERO"],
+	"journeymansNotebook" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MINOR",
-		"value": 5000,	
-		"text":
-		{
-			"name": "Journeyman's Notebook",
-			"description": "{Journeyman's Notebook}\r\n\r\nContains all second level spells.",
-			"event": "Around noon, you stopped at a small stream to cool off when a man approached you, leading two loaded mules. He complained to you that his third mule had run away along with all his provisions, and asked you for some food to get to the nearest city, in exchange for the Journeyman's Notebook. You could have given him food just like that, but you didn’t refuse the Notebook either."
+		"class" : "MINOR",
+		"value" : 5000,
+		"text" : {
+			"name" : "Journeyman's Notebook",
+			"description" : "{Journeyman's Notebook}\r\n\r\nContains all second level spells.",
+			"event" : "Around noon, you stopped at a small stream to cool off when a man approached you, leading two loaded mules. He complained to you that his third mule had run away along with all his provisions, and asked you for some food to get to the nearest city, in exchange for the Journeyman's Notebook. You could have given him food just like that, but you didn’t refuse the Notebook either."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/journeymansNotebook.bmp",
-			"map": "H4/map/JOURNEYMANSNOTEBOOK.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/journeymansNotebook.bmp",
+			"map" : "H4/map/JOURNEYMANSNOTEBOOK.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"spellsOfLevel2" :
-			{
-				"type": "SPELLS_OF_LEVEL",
+		"bonuses" : {
+			"spellsOfLevel2" : {
+				"type" : "SPELLS_OF_LEVEL",
 				"subtype" : "spellLevel2",
-				"val": 0
+				"val" : 0
 			}
 		}
 	},
-	"mastersSpellbook":
-	{
-		"type": ["HERO"],
+	"mastersSpellbook" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MAJOR",
-		"value": 10000,	
-		"text":
-		{
-			"name": "Master's Spellbook",
-			"description": "{Master's Spellbook}\r\n\r\nContains all third level spells.",
-			"event": "Taking a quick glance at the garden scarecrow, you noticed that one of his arms was moving! Turning around, you saw that the scarecrow was holding a book in its wooden hand. Carefully pulling out the tome, you discovered that it was the Master's Spellbook. But the scarecrow didn’t have it when you passed by!"
+		"class" : "MAJOR",
+		"value" : 10000,
+		"text" : {
+			"name" : "Master's Spellbook",
+			"description" : "{Master's Spellbook}\r\n\r\nContains all third level spells.",
+			"event" : "Taking a quick glance at the garden scarecrow, you noticed that one of his arms was moving! Turning around, you saw that the scarecrow was holding a book in its wooden hand. Carefully pulling out the tome, you discovered that it was the Master's Spellbook. But the scarecrow didn’t have it when you passed by!"
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/mastersSpellbook.bmp",
-			"map": "H4/map/MASTERSSPELLBOOK.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/mastersSpellbook.bmp",
+			"map" : "H4/map/MASTERSSPELLBOOK.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"spellsOfLevel3" :
-			{
-				"type": "SPELLS_OF_LEVEL",
+		"bonuses" : {
+			"spellsOfLevel3" : {
+				"type" : "SPELLS_OF_LEVEL",
 				"subtype" : "spellLevel3",
-				"val": 0
+				"val" : 0
 			}
 		}
 	},
-	"guildmastersCompedium":
-	{
-		"type": ["HERO"],
+	"guildmastersCompedium" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "RELIC",
-		"value": 20000,	
-		"text":
-		{
-			"name": "Guildmaster's Compendium",
-			"description": "{Guildmaster's Compendium}\r\n\r\nContains all fourth level spells.",
-			"event": "All day long a songbird has been circling above your head. At first it was funny, but later it became annoying. Well, it won’t shut up! Having refreshed yourself, you handed it some corn kernels in your palm. Having sat on your hand to peck some grains, the bird suddenly turned into a weighty book - the Guildmaster's Compendium."
+		"class" : "RELIC",
+		"value" : 20000,
+		"text" : {
+			"name" : "Guildmaster's Compendium",
+			"description" : "{Guildmaster's Compendium}\r\n\r\nContains all fourth level spells.",
+			"event" : "All day long a songbird has been circling above your head. At first it was funny, but later it became annoying. Well, it won’t shut up! Having refreshed yourself, you handed it some corn kernels in your palm. Having sat on your hand to peck some grains, the bird suddenly turned into a weighty book - the Guildmaster's Compendium."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/guildmastersCompendium.bmp",
-			"map": "H4/map/GUILDMASTERSCOMPEDIUM.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/guildmastersCompendium.bmp",
+			"map" : "H4/map/GUILDMASTERSCOMPEDIUM.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"spellsOfLevel4" :
-			{
-				"type": "SPELLS_OF_LEVEL",
+		"bonuses" : {
+			"spellsOfLevel4" : {
+				"type" : "SPELLS_OF_LEVEL",
 				"subtype" : "spellLevel4",
-				"val": 0
+				"val" : 0
 			}
 		}
 	}

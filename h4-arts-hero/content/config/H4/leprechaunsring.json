@@ -1,28 +1,25 @@
 {
-	"leprechaunsRing":
-	{
-		"type": ["HERO"],
+	"leprechaunsRing" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RING",
-		"class": "MINOR",
-		"value": 2000,	
-		"text":
-		{
-			"name": "Leprechaun's Ring",
-			"description": "{Leprechaun's Ring}\r\n\r\nGives +2 luck to the hero.",
-			"event": "You were picking mushrooms for your evening soup when you found a Leprechaun Ring under one of the mushroom caps."
+		"class" : "MINOR",
+		"value" : 2000,
+		"text" : {
+			"name" : "Leprechaun's Ring",
+			"description" : "{Leprechaun's Ring}\r\n\r\nGives +2 luck to the hero.",
+			"event" : "You were picking mushrooms for your evening soup when you found a Leprechaun Ring under one of the mushroom caps."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/leprechaunsRing.bmp",
-			"map": "H4/map/LEPRECHAUNSRING.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/leprechaunsRing.bmp",
+			"map" : "H4/map/LEPRECHAUNSRING.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"luck" :
-			{
-				"type": "LUCK",
-				"val": 2
+		"bonuses" : {
+			"luck" : {
+				"type" : "LUCK",
+				"val" : 2
 			}
 		}
 	}

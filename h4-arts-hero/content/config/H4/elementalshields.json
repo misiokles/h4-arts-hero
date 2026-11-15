@@ -1,141 +1,137 @@
 {
-	"shieldOfChaos":
-	{
-		"type": ["HERO"],
+	"shieldOfChaos" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MAJOR",
-		"value": 8000,	
-		"text":
-		{
-			"name": "Shield of Chaos",
-			"description": "{Shield of Chaos}\r\n\r\nGives all friendly creatures Expert Protection From Water. It also gives the hero +3 Defence.",
-			"event": "You saw two skeletons sprawled on the ground in front of you - two warriors who had fallen in battle. One of them still clutched his shield, untouched by time. Marvelous! Although the Chaos Shield didn't help this poor guy, maybe it will bring you more luck."
+		"class" : "MAJOR",
+		"value" : 8000,
+		"text" : {
+			"name" : "Shield of Chaos",
+			"description" : "{Shield of Chaos}\r\n\r\nGives all friendly creatures Expert Protection From Water. It also gives the hero +3 Defence.",
+			"event" : "You saw two skeletons sprawled on the ground in front of you - two warriors who had fallen in battle. One of them still clutched his shield, untouched by time. Marvelous! Although the Chaos Shield didn't help this poor guy, maybe it will bring you more luck."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/shieldOfChaos.bmp",
-			"map": "H4/map/SHIELDOFCHAOS.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/shieldOfChaos.bmp",
+			"map" : "H4/map/SHIELDOFCHAOS.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"defence" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 3
+		"bonuses" : {
+			"defence" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 3
 			},
-			"spellProtectWater" :
-			{
+			"spellProtectWater" : {
 				"type" : "COMBAT_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
-				"addInfo" : { "spell" : "core:protectWater", "massive" : true }				
+				"addInfo" : {
+					"spell" : "core:protectWater",
+					"massive" : true
+				}
 			}
 		}
 	},
-	"shieldOfOrder":
-	{
-		"type": ["HERO"],
+	"shieldOfOrder" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MAJOR",
-		"value": 8000,	
-		"text":
-		{
-			"name": "Shield of Order",
-			"description": "{Shield of Order}\r\n\r\nGives all friendly creatures Expert Protection From Fire. It also gives the hero +3 Defence.",
-			"event": "At the edge of the road stood a statue, cracked and covered with moss. Strange, but in its hand there was a real shield, as if it had once been a person - maybe a knight who looked into the eyes of the Medusa... Looking around, you decided to take the shield. With great difficulty you managed to snatch the Shield of Order from the stone hands of the statue."
+		"class" : "MAJOR",
+		"value" : 8000,
+		"text" : {
+			"name" : "Shield of Order",
+			"description" : "{Shield of Order}\r\n\r\nGives all friendly creatures Expert Protection From Fire. It also gives the hero +3 Defence.",
+			"event" : "At the edge of the road stood a statue, cracked and covered with moss. Strange, but in its hand there was a real shield, as if it had once been a person - maybe a knight who looked into the eyes of the Medusa... Looking around, you decided to take the shield. With great difficulty you managed to snatch the Shield of Order from the stone hands of the statue."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/shieldOfOrder.bmp",
-			"map": "H4/map/SHIELDOFORDER.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/shieldOfOrder.bmp",
+			"map" : "H4/map/SHIELDOFORDER.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"defense" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 3
+		"bonuses" : {
+			"defense" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 3
 			},
-			"protectFire" :
-			{
+			"protectFire" : {
 				"type" : "COMBAT_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
-				"addInfo" : { "spell" : "core:protectFire", "massive" : true }	
+				"addInfo" : {
+					"spell" : "core:protectFire",
+					"massive" : true
+				}
 			}
 		}
 	},
-	"shieldOfAir":
-	{
-		"type": ["HERO"],
+	"shieldOfAir" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MAJOR",
-		"value": 8000,	
-		"text":
-		{
-			"name": "Shield of Air",
-			"description": "{Shield of Air}\r\n\r\nGives all friendly creatures Expert Protection From Earth. It also gives the hero +3 Defence.",
-			"event": "Strange picture. It's not every day you see a bronze gong and hammer hanging on a tree. Having become interested, you approached the tree on your horse, looked around to see if anyone was watching you, and hit the gong. Instead of a ringing sound, there was a blinding flash that knocked you off your feet. When you woke up, the Shield of Air was already hanging on the tree."
+		"class" : "MAJOR",
+		"value" : 8000,
+		"text" : {
+			"name" : "Shield of Air",
+			"description" : "{Shield of Air}\r\n\r\nGives all friendly creatures Expert Protection From Earth. It also gives the hero +3 Defence.",
+			"event" : "Strange picture. It's not every day you see a bronze gong and hammer hanging on a tree. Having become interested, you approached the tree on your horse, looked around to see if anyone was watching you, and hit the gong. Instead of a ringing sound, there was a blinding flash that knocked you off your feet. When you woke up, the Shield of Air was already hanging on the tree."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/shieldOfAir.bmp",
-			"map": "H4/map/SHIELDOFAIR.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/shieldOfAir.bmp",
+			"map" : "H4/map/SHIELDOFAIR.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"defence" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 3
+		"bonuses" : {
+			"defence" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 3
 			},
-			"protectEarth" :
-			{
+			"protectEarth" : {
 				"type" : "COMBAT_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
-				"addInfo" : { "spell" : "core:protectEarth", "massive" : true }	
+				"addInfo" : {
+					"spell" : "core:protectEarth",
+					"massive" : true
+				}
 			}
 		}
 	},
-	"organicShield":
-	{
-		"type": ["HERO"],
+	"organicShield" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "LEFT_HAND",
-		"class": "MAJOR",
-		"value": 8000,	
-		"text":
-		{
-			"name": "Organic Shield",
-			"description": "{Ruinous Shield}\r\n\r\nGives all friendly creatures Expert Protection From Air. It also gives the hero +3 Defence.",
-			"event": "Having approached the pond, you noticed that everything around seemed to have died out: all the plants had turned to dust, not a single animal or bird was visible in the entire area. But this was not just a dead place. Taking a closer look, you discovered a Ruinous Shield in the water. Of course you took it with you. Perhaps this place will come to life someday?"
+		"class" : "MAJOR",
+		"value" : 8000,
+		"text" : {
+			"name" : "Organic Shield",
+			"description" : "{Ruinous Shield}\r\n\r\nGives all friendly creatures Expert Protection From Air. It also gives the hero +3 Defence.",
+			"event" : "Having approached the pond, you noticed that everything around seemed to have died out: all the plants had turned to dust, not a single animal or bird was visible in the entire area. But this was not just a dead place. Taking a closer look, you discovered a Ruinous Shield in the water. Of course you took it with you. Perhaps this place will come to life someday?"
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/organicShield.bmp",
-			"map": "H4/map/ORGANICSHIELD.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/organicShield.bmp",
+			"map" : "H4/map/ORGANICSHIELD.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"defense" :
-			{
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 3
+		"bonuses" : {
+			"defense" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 3
 			},
-			"protecAir" :
-			{
+			"protecAir" : {
 				"type" : "COMBAT_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
-				"addInfo" : { "spell" : "core:protectAir", "massive" : true }	
+				"addInfo" : {
+					"spell" : "core:protectAir",
+					"massive" : true
+				}
 			}
 		}
 	}

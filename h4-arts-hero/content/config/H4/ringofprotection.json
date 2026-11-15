@@ -1,35 +1,31 @@
 {
-	"ringOfProtection":
-	{
-		"type": ["HERO"],
+	"ringOfProtection" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RING",
-		"class": "MINOR",
-		"value": 5000,	
-		"text":
-		{
-			"name": "Ring of Protection",
-			"description": "{Ring of Protection}\r\n\r\nGives all friendly targets +5% damage resistance.",
-			"event": "You stared at how a crow was attacked by a sparrow guarding her nest. The poor crow circled this way and that, trying to fight off the annoying bird, and as a result dropped some object from its beak. Having picked it up, you realized that you had found the Ring of Protection."
+		"class" : "MINOR",
+		"value" : 5000,
+		"text" : {
+			"name" : "Ring of Protection",
+			"description" : "{Ring of Protection}\r\n\r\nGives all friendly targets +5% damage resistance.",
+			"event" : "You stared at how a crow was attacked by a sparrow guarding her nest. The poor crow circled this way and that, trying to fight off the annoying bird, and as a result dropped some object from its beak. Having picked it up, you realized that you had found the Ring of Protection."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/ringOfProtection.bmp",
-			"map": "H4/map/RINGOFPROTECTION.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/ringOfProtection.bmp",
+			"map" : "H4/map/RINGOFPROTECTION.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"damageMelee" :
-			{
-				"type": "GENERAL_DAMAGE_REDUCTION",
-				"subtype": "damageTypeMelee",
-				"val": 5
+		"bonuses" : {
+			"damageMelee" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 5
 			},
-			"damageRanged" :
-			{
-				"type": "GENERAL_DAMAGE_REDUCTION",
-				"subtype": "damageTypeRanged",
-				"val": 5
+			"damageRanged" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
+				"val" : 5
 			}
 		}
 	}

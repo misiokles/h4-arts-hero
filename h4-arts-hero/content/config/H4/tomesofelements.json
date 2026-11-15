@@ -1,202 +1,176 @@
 {
-	"tomeOfLife":
-	{
-		"type": ["HERO"],
+	"tomeOfLife" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 6000,	
-		"text":
-		{
-			"name": "Tome of Life",
-			"description": "{Tome of Life}\r\n\r\nAdds Expert Resurrection, Cure and Animate Dead to hero's spellbook.",
-			"event": "Like many other pilgrims, you have reached the hut of a monk living in the wilderness. This monk could resurrect people. After a short conversation, the good-natured old man handed you a gift - the Tome of Life. You refused to accept such a gift, but the monk just shrugged and said: \"The book itself chooses who it wants to be with - and I don’t decide anything. Good luck to you!\""
+		"class" : "MAJOR",
+		"value" : 6000,
+		"text" : {
+			"name" : "Tome of Life",
+			"description" : "{Tome of Life}\r\n\r\nAdds Expert Resurrection, Cure and Animate Dead to hero's spellbook.",
+			"event" : "Like many other pilgrims, you have reached the hut of a monk living in the wilderness. This monk could resurrect people. After a short conversation, the good-natured old man handed you a gift - the Tome of Life. You refused to accept such a gift, but the monk just shrugged and said: \"The book itself chooses who it wants to be with - and I don’t decide anything. Good luck to you!\""
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/tomeOfLife.bmp",
-			"map": "H4/map/TOMEOFLIFE.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/tomeOfLife.bmp",
+			"map" : "H4/map/TOMEOFLIFE.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"resurrection" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"resurrection" : {
+				"type" : "SPELL",
 				"subtype" : "spell.resurrection",
-				"val": 3
+				"val" : 3
 			},
-			"cure" :
-			{
-				"type": "SPELL",
+			"cure" : {
+				"type" : "SPELL",
 				"subtype" : "spell.cure",
-				"val": 3
+				"val" : 3
 			},
-			"animateDead" :
-			{
-				"type": "SPELL",
+			"animateDead" : {
+				"type" : "SPELL",
 				"subtype" : "spell.animateDead",
-				"val": 3
+				"val" : 3
 			}
 		}
 	},
-	"tomeOfDeath":
-	{
-		"type": ["HERO"],
+	"tomeOfDeath" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 6000,	
-		"text":
-		{
-			"name": "Tome of Death",
-			"description": "{Tome of Death}\r\n\r\nAdds Expert Sacrifice, Berserk and Frenzy to hero's spellbook.",
-			"event": "A thin man dressed as a sailor walked straight into you; something bit into his chest. \"My fault... I should have thought with my head... After all, I knew... I should have thrown her back into the sea! Normal books don't float so easily on the open sea...\" The sailor suddenly died right before your eyes. Something fell out of his hands - it was the Tome of Death."
+		"class" : "MAJOR",
+		"value" : 6000,
+		"text" : {
+			"name" : "Tome of Death",
+			"description" : "{Tome of Death}\r\n\r\nAdds Expert Sacrifice, Berserk and Frenzy to hero's spellbook.",
+			"event" : "A thin man dressed as a sailor walked straight into you; something bit into his chest. \"My fault... I should have thought with my head... After all, I knew... I should have thrown her back into the sea! Normal books don't float so easily on the open sea...\" The sailor suddenly died right before your eyes. Something fell out of his hands - it was the Tome of Death."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/tomeOfDeath.bmp",
-			"map": "H4/map/TOMEOFDEATH.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/tomeOfDeath.bmp",
+			"map" : "H4/map/TOMEOFDEATH.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"sacrifice" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"sacrifice" : {
+				"type" : "SPELL",
 				"subtype" : "spell.sacrifice",
-				"val": 3
+				"val" : 3
 			},
-			"berserk" :
-			{
-				"type": "SPELL",
+			"berserk" : {
+				"type" : "SPELL",
 				"subtype" : "spell.berserk",
-				"val": 3
+				"val" : 3
 			},
-			"frenzy" :
-			{
-				"type": "SPELL",
+			"frenzy" : {
+				"type" : "SPELL",
 				"subtype" : "spell.frenzy",
-				"val": 3
+				"val" : 3
 			}
 		}
 	},
-	"tomeOfChaos":
-	{
-		"type": ["HERO"],
+	"tomeOfChaos" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 6000,	
-		"text":
-		{
-			"name": "Tome of Chaos",
-			"description": "{Tome of Chaos}\r\n\r\nAdds Expert Armageddon, Implosion and Chain Lightning to hero's spellbook.",
-			"event": "In search of something edible, even an apple, you rummaged through all your things, when suddenly you came across some strange book. As the name suggests, it was the Tome of Chaos. Well, now everything is clear! This book has a bad reputation for magically passing from one hand to another at the most inopportune moments. It seems that now you are lucky too: at least for a while."
+		"class" : "MAJOR",
+		"value" : 6000,
+		"text" : {
+			"name" : "Tome of Chaos",
+			"description" : "{Tome of Chaos}\r\n\r\nAdds Expert Armageddon, Implosion and Chain Lightning to hero's spellbook.",
+			"event" : "In search of something edible, even an apple, you rummaged through all your things, when suddenly you came across some strange book. As the name suggests, it was the Tome of Chaos. Well, now everything is clear! This book has a bad reputation for magically passing from one hand to another at the most inopportune moments. It seems that now you are lucky too: at least for a while."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/tomeOfChaos.bmp",
-			"map": "H4/map/TOMEOFCHAOS.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/tomeOfChaos.bmp",
+			"map" : "H4/map/TOMEOFCHAOS.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
-
 		},
-		"bonuses":
-		{
-			"armageddon" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"armageddon" : {
+				"type" : "SPELL",
 				"subtype" : "spell.armageddon",
-				"val": 3
+				"val" : 3
 			},
-			"implosion" :
-			{
-				"type": "SPELL",
+			"implosion" : {
+				"type" : "SPELL",
 				"subtype" : "spell.implosion",
-				"val": 3
+				"val" : 3
 			},
-			"chainLightning" :
-			{
-				"type": "SPELL",
+			"chainLightning" : {
+				"type" : "SPELL",
 				"subtype" : "spell.chainLightning",
-				"val": 3
+				"val" : 3
 			}
 		}
 	},
-	"tomeOfOrder":
-	{
-		"type": ["HERO"],
+	"tomeOfOrder" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 6000,	
-		"text":
-		{
-			"name": "Tome of Order",
-			"description": "{Tome of Order}\r\n\r\nAdds Expert Clone, Teleport and Force Field to hero's spellbook.",
-			"event": "The masked man rushed past you, throwing something into the nearby bushes along the way. A moment later, a line of warriors rushed behind him, apparently in pursuit of the rider. When everything calmed down, you searched the bushes and found the Tome of Order there."
+		"class" : "MAJOR",
+		"value" : 6000,
+		"text" : {
+			"name" : "Tome of Order",
+			"description" : "{Tome of Order}\r\n\r\nAdds Expert Clone, Teleport and Force Field to hero's spellbook.",
+			"event" : "The masked man rushed past you, throwing something into the nearby bushes along the way. A moment later, a line of warriors rushed behind him, apparently in pursuit of the rider. When everything calmed down, you searched the bushes and found the Tome of Order there."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/tomeOfOrder.bmp",
-			"map": "H4/map/TOMEOFORDER.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/tomeOfOrder.bmp",
+			"map" : "H4/map/TOMEOFORDER.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"clone" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"clone" : {
+				"type" : "SPELL",
 				"subtype" : "spell.clone",
-				"val": 3
+				"val" : 3
 			},
-			"teleport" :
-			{
-				"type": "SPELL",
+			"teleport" : {
+				"type" : "SPELL",
 				"subtype" : "spell.teleport",
-				"val": 3
+				"val" : 3
 			},
-			"forceField" :
-			{
-				"type": "SPELL",
+			"forceField" : {
+				"type" : "SPELL",
 				"subtype" : "spell.forceField",
-				"val": 3
+				"val" : 3
 			}
 		}
 	},
-	"tomeOfNature":
-	{
-		"type": ["HERO"],
+	"tomeOfNature" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 6000,	
-		"text":
-		{
-			"name": "Tome of Nature",
-			"description": "{Tome of Nature}\r\n\r\nAdds Expert Dispel, Quick Sand and Town Portal to hero's spellbook.",
-			"event": "Standing next to a hermit's bookshelf, you were carefully studying his modest library when you discovered a delicate yellow flower growing on the cover of one of the books! Taking a closer look, you recognized this volume as the Tome of Nature. The hermit was kind enough to lend it to you for a while."
+		"class" : "MAJOR",
+		"value" : 6000,
+		"text" : {
+			"name" : "Tome of Nature",
+			"description" : "{Tome of Nature}\r\n\r\nAdds Expert Dispel, Quick Sand and Town Portal to hero's spellbook.",
+			"event" : "Standing next to a hermit's bookshelf, you were carefully studying his modest library when you discovered a delicate yellow flower growing on the cover of one of the books! Taking a closer look, you recognized this volume as the Tome of Nature. The hermit was kind enough to lend it to you for a while."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/tomeOfNature.bmp",
-			"map": "H4/map/TOMEOFNATURE.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/tomeOfNature.bmp",
+			"map" : "H4/map/TOMEOFNATURE.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"dispel" :
-			{
-				"type": "SPELL",
+		"bonuses" : {
+			"dispel" : {
+				"type" : "SPELL",
 				"subtype" : "spell.dispel",
-				"val": 3
+				"val" : 3
 			},
-			"quickSand" :
-			{
-				"type": "SPELL",
+			"quickSand" : {
+				"type" : "SPELL",
 				"subtype" : "spell.quicksand",
-				"val": 3
+				"val" : 3
 			},
-			"townPortal" :
-			{
-				"type": "SPELL",
+			"townPortal" : {
+				"type" : "SPELL",
 				"subtype" : "spell.townPortal",
-				"val": 3
+				"val" : 3
 			}
 		}
 	}

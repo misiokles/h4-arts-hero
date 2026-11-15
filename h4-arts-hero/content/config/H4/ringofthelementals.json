@@ -1,45 +1,39 @@
 {
-	"ringOfTheElementals":
-	{
-		"type": ["HERO"],
+	"ringOfTheElementals" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RING",
-		"class": "RELIC",
-		"value": 12000,	
-		"text":
-		{
-			"name": "Ring of the Elementals",
-			"description": "{Ring of the Elementals}\r\n\r\nAll Summon Elemental spells create twice as many creatures as normal.",
-			"event": "While examining the behemoth's dung pile and trying to figure out how long ago it passed here, you found the Ring of the Elementals. Let's hope you have better luck than its previous owner."
+		"class" : "RELIC",
+		"value" : 12000,
+		"text" : {
+			"name" : "Ring of the Elementals",
+			"description" : "{Ring of the Elementals}\r\n\r\nAll Summon Elemental spells create twice as many creatures as normal.",
+			"event" : "While examining the behemoth's dung pile and trying to figure out how long ago it passed here, you found the Ring of the Elementals. Let's hope you have better luck than its previous owner."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/ringOfTheElementals.bmp",
-			"map": "H4/map/RINGOFTHEELEMENTALS.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/ringOfTheElementals.bmp",
+			"map" : "H4/map/RINGOFTHEELEMENTALS.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"fire" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
+		"bonuses" : {
+			"fire" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
 				"subtype" : "spell.fireElemental",
 				"val" : 100
-			},		
-			"water" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
+			},
+			"water" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
 				"subtype" : "spell.waterElemental",
 				"val" : 100
 			},
-			"air" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
+			"air" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
 				"subtype" : "spell.airElemental",
 				"val" : 100
 			},
-			"earth" :
-			{
-				"type": "SPECIFIC_SPELL_DAMAGE",
+			"earth" : {
+				"type" : "SPECIFIC_SPELL_DAMAGE",
 				"subtype" : "spell.earthElemental",
 				"val" : 100
 			}

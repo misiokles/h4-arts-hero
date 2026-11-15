@@ -1,31 +1,33 @@
 {
-	"davidsSling":
-	{
-		"type": ["HERO"],
+	"davidsSling" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "MISC",
-		"class": "MAJOR",
-		"value": 5000,	
-		"text":
-		{
-			"name": "David's Sling",
-			"description": "{David's Sling}\r\n\r\nAll ranged allies are enchanted with Slayer spell.",
-			"event": "At first it seemed to you that it was just a strip of fabric hanging on a bush - a scrap of clothing from some traveler. But it turned out to be the David's Sling. So lucky, so lucky!"
+		"class" : "MAJOR",
+		"value" : 5000,
+		"text" : {
+			"name" : "David's Sling",
+			"description" : "{David's Sling}\r\n\r\nAll ranged allies are enchanted with Slayer spell.",
+			"event" : "At first it seemed to you that it was just a strip of fabric hanging on a bush - a scrap of clothing from some traveler. But it turned out to be the David's Sling. So lucky, so lucky!"
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/davidsSling.bmp",
-			"map": "H4/map/DAVIDSSLING.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/davidsSling.bmp",
+			"map" : "H4/map/DAVIDSSLING.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"slayer" :
-			{
-    "type" : "COMBAT_EVENT_TRIGGER",
-    "subtype" : "enchanted",
-    "val" : 3,
-    "addInfo" : { "spell" : "core:slayer", "massive" : true },
-				"limiters" : ["SHOOTER_ONLY"]
+		"bonuses" : {
+			"slayer" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 3,
+				"addInfo" : {
+					"spell" : "core:slayer",
+					"massive" : true
+				},
+				"limiters" : [
+					"SHOOTER_ONLY"
+				]
 			}
 		}
 	}

@@ -1,31 +1,30 @@
 {
-	"ringOfTheWitch":
-	{
-		"type": ["HERO"],
+	"ringOfTheWitch" : {
+		"type" : [
+			"HERO"
+		],
 		"slot" : "RING",
-		"class": "MINOR",
-		"value": 5000,	
-		"text":
-		{
-			"name": "Ring of The Witch",
-			"description": "{Ring of the Witch}\r\n\r\nReduces the number of casts of hostile creatures by 1.",
-			"event": "During your travels, you meet an elderly necromancer. He tells you about the witch that annoys him very much. When you come to the witch, she asks not to kill her and promises not to annoy the necromancer. To thank you for that service, she gives you the Ring of the Witch."
+		"class" : "MINOR",
+		"value" : 5000,
+		"text" : {
+			"name" : "Ring of The Witch",
+			"description" : "{Ring of the Witch}\r\n\r\nReduces the number of casts of hostile creatures by 1.",
+			"event" : "During your travels, you meet an elderly necromancer. He tells you about the witch that annoys him very much. When you come to the witch, she asks not to kill her and promises not to annoy the necromancer. To thank you for that service, she gives you the Ring of the Witch."
 		},
-		"graphics":
-		{
-			"image": "H4/iconsSmall/ringOfTheWitch.bmp",
-			"map": "H4/map/RINGOFTHEWITCH.def",
+		"graphics" : {
+			"image" : "H4/iconsSmall/ringOfTheWitch.bmp",
+			"map" : "H4/map/RINGOFTHEWITCH.def",
 			"scenarioBonus" : "H4/scenarioBonuses/bonusBlank.png"
 		},
-		"bonuses":
-		{
-			"casts" :
-			{
-				"type": "CASTS",
+		"bonuses" : {
+			"casts" : {
+				"type" : "CASTS",
 				"val" : -1,
-				"propagator": "BATTLE_WIDE",
+				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [ "OPPOSITE_SIDE" ]
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				]
 			}
 		}
 	}

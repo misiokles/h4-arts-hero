@@ -21,9 +21,10 @@
 		{
 			"slayer" :
 			{
-				"subtype" : "spell.slayer",
-				"type" : "ENCHANTED",
-				"val" : 3,
+    "type" : "COMBAT_EVENT_TRIGGER",
+    "subtype" : "enchanted",
+    "val" : 3,
+    "addInfo" : { "spell" : "core:slayer", "massive" : true },
 				"limiters" : ["SHOOTER_ONLY"]
 			}
 		}

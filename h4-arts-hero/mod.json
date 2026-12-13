@@ -3,12 +3,13 @@
 	"description" : "Artifacts from Heroes of Might & Magic 4",
 	"author" : "Graphics: Kuririn, mod : Warmonger",
 	"contact" : "http://forum.vcmi.eu/viewtopic.php?t=686",
-	"version" : "1.08",
+	"version" : "1.09",
 	"modType" : "Artifacts",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.09" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events."],
 		"1.08" : [
 			"Update to vcmi-1.8 format"
 		],

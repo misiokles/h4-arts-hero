@@ -23,7 +23,7 @@
 				"val" : 3
 			},
 			"spellProtectWater" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
 				"addInfo" : {
@@ -57,7 +57,7 @@
 				"val" : 3
 			},
 			"protectFire" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
 				"addInfo" : {
@@ -91,7 +91,7 @@
 				"val" : 3
 			},
 			"protectEarth" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
 				"addInfo" : {
@@ -125,7 +125,7 @@
 				"val" : 3
 			},
 			"protecAir" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"val" : 3,
 				"addInfo" : {

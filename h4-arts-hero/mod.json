@@ -9,7 +9,10 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.09" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events."],
+		"1.09" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events."
+		],
 		"1.08" : [
 			"Update to vcmi-1.8 format"
 		],
